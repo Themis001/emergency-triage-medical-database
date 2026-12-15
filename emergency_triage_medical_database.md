@@ -1,309 +1,1018 @@
 # Emergency Triage -- Medical Conditions Database
 
-## Cardiac and Neurological
+## Category
+Emergency Triage
 
-  -----------------------------------------------------------------------------------------------------------
-  ID         Medical        Department    Doctor           Green --       Yellow -- Needs   Red -- Critical
-             condition                    specialization   Stable / no    assessment        warning signs
-                                                           identified red                   
-                                                           flags                            
-  ---------- -------------- ------------- ---------------- -------------- ----------------- -----------------
-  MED001     Heart attack   Cardiology    Cardiologist     No current     New chest         Persistent chest
-                                                           symptoms       discomfort on     pressure,
-                                                           (risk-factor   exertion          sweating,
-                                                           screening                        breathlessness,
-                                                           only)                            pain radiating to
-                                                                                            arm or jaw,
-                                                                                            fainting
+---
 
-  MED002     Angina         Cardiology    Cardiologist     No current     Predictable chest Chest pain at
-                                                           chest pain     tightness during  rest, prolonged
-                                                                          exertion,         or worsening pain
-                                                                          relieved by rest  
+# Heart attack
 
-  MED003     Acute heart    Cardiology    Cardiologist     Stable, mild   Increasing        Severe
-             failure (fluid                                leg swelling   breathlessness,   breathlessness at
-             in lungs)                                                    swollen legs,     rest, pink frothy
-                                                                          difficulty lying  sputum, confusion
-                                                                          flat              
+## Category
+Emergency Triage
 
-  MED004     Atrial         Cardiology    Cardiologist     Known          Palpitations,     Chest pain,
-             fibrillation                                  irregular      mild dizziness,   fainting, severe
-             (irregular                                    rhythm, no     breathlessness    breathlessness,
-             heartbeat)                                    symptoms                         stroke symptoms
+## Relevant Condition ID
+MED001
 
-  MED005     Hypertensive   Cardiology /  Cardiologist /   Elevated blood Very high blood   Very high blood
-             crisis         Emergency     Emergency        pressure       pressure          pressure with
-                            Medicine      Physician        without        requiring prompt  chest pain,
-                                                           symptoms or    reassessment      neurological
-                                                           signs of acute                   symptoms,
-                                                           organ injury                     confusion or
-                                                                                            breathlessness
+## Department
+Cardiology
 
-  MED006     Stroke         Neurology     Neurologist /    No new         New transient     Sudden facial
-                                          Emergency        neurological   weakness or       droop, arm
-                                          Physician        symptoms       speech            weakness, speech
-                                                                          disturbance       difficulty,
-                                                                                            vision loss or
-                                                                                            loss of balance
+## Doctor Specialization
+Cardiologist
 
-  MED007     Brain          Neurology /   Neurologist /    Not applicable Not applicable    Sudden severe
-             haemorrhage    Emergency     Neurosurgeon     once suspected once suspected    headache,
-                            Medicine                                                        vomiting,
-                                                                                            confusion,
-                                                                                            seizure or
-                                                                                            collapse
+## Green -- Stable / No Identified Red Flags
+No current symptoms (risk-factor screening only)
 
-  MED008     Pulmonary      Pulmonology / Pulmonologist /  No symptoms    Mild unexplained  Sudden severe
-             embolism (lung Emergency     Emergency        (risk-factor   breathlessness or breathlessness,
-             clot)          Medicine      Physician        screening      chest discomfort  chest pain,
-                                                           only)                            fainting or
-                                                                                            coughing blood
+## Yellow -- Needs Assessment
+New chest discomfort on exertion
 
-  MED009     Seizures /     Neurology /   Neurologist /    Known          Single seizure    Seizure lasting 5
-             Status         Emergency     Emergency        epilepsy,      followed by full  minutes or
-             epilepticus    Medicine      Physician        fully          recovery          longer, or
-                                                           recovered and                    repeated seizures
-                                                           stable                           without recovery
+## Red -- Critical Warning Signs
+Persistent chest pressure, sweating, breathlessness, pain radiating to arm or jaw, fainting
 
-  MED010     Severe         Neurology     Neurologist      Mild familiar  Severe familiar   Sudden
-             migraine                                      headache, no   headache with     thunderclap
-                                                           warning signs  nausea or light   headache, new
-                                                                          sensitivity       neurological
-                                                                                            deficit or
-                                                                                            confusion
-  -----------------------------------------------------------------------------------------------------------
+---
 
-## Respiratory and Infectious Diseases
+# Angina
 
-  --------------------------------------------------------------------------------------------------------
-  ID         Medical      Department    Doctor           Green --       Yellow -- Needs  Red -- Critical
-             condition                  specialization   Stable / no    assessment       warning signs
-                                                         identified red                  
-                                                         flags                           
-  ---------- ------------ ------------- ---------------- -------------- ---------------- -----------------
-  MED011     Severe       Pulmonology / Pulmonologist /  No current     Wheezing or      Severe
-             asthma       Emergency     Emergency        symptoms       cough requiring  breathlessness,
-             attack       Medicine      Physician                       assessment       inability to
-                                                                                         speak,
-                                                                                         exhaustion, blue
-                                                                                         lips or very poor
-                                                                                         air movement
+## Category
+Emergency Triage
 
-  MED012     Moderate     Pulmonology   Pulmonologist    No current     Wheezing, chest  Severe
-             asthma                                      symptoms       tightness, mild  breathlessness,
-             attack                                                     to moderate      inability to
-                                                                        breathlessness   speak or poor
-                                                                                         response to
-                                                                                         prescribed
-                                                                                         reliever
+## Relevant Condition ID
+MED002
 
-  MED013     Pneumonia    Pulmonology / Pulmonologist /  Mild cough,    Fever,           Severe breathing
-                          General       Physician        normal         productive       difficulty, blue
-                          Medicine                       breathing      cough, chest     lips, confusion
-                                                                        discomfort       or low oxygen
+## Department
+Cardiology
 
-  MED014     Common cold  General       General          Runny nose,    Fever, body      Severe
-             / flu        Medicine      Physician        sneezing, mild aches, worsening breathlessness,
-                                                         cough          cough            confusion or
-                                                                                         chest pain
+## Doctor Specialization
+Cardiologist
 
-  MED015     Sepsis /     Emergency     Emergency        No symptoms    Suspected        Confusion, very
-             Septic shock Medicine /    Physician /      (risk-factor   infection with   low blood
-                          General       Intensivist      screening      fever and        pressure, cold
-                          Medicine                       only)          worsening        clammy skin,
-                                                                        condition        rapid breathing
-                                                                                         or collapse
+## Green -- Stable / No Identified Red Flags
+No current chest pain
 
-  MED016     Meningitis   General       Physician /      Not applicable Fever with       Fever, stiff
-                          Medicine /    Neurologist      once suspected headache or neck neck, severe
-                          Neurology                                     discomfort       headache,
-                                                                                         confusion,
-                                                                                         seizure or
-                                                                                         reduced
-                                                                                         consciousness
+## Yellow -- Needs Assessment
+Predictable chest tightness during exertion, relieved by rest
 
-  MED017     Dengue fever General       General          Mild fever,    High fever,      Severe abdominal
-                          Medicine      Physician        body aches,    headache, rash,  pain, persistent
-                                                         normal fluid   body pain        vomiting,
-                                                         intake                          bleeding, cold
-                                                                                         clammy skin or
-                                                                                         shock signs
+## Red -- Critical Warning Signs
+Chest pain at rest, prolonged or worsening pain
 
-  MED018     Severe       Emergency     Emergency        Not applicable Warning signs    Shock,
-             dengue       Medicine /    Physician /      once severe    requiring        significant
-                          General       Physician        dengue is      hospital         bleeding or
-                          Medicine                       suspected      assessment       severe organ
-                                                                                         dysfunction
+---
 
-  MED019     Malaria      General       General          No symptoms    Fever, chills,   Confusion,
-                          Medicine      Physician /      (risk-factor   sweating,        seizures,
-                                        Infectious       screening      headache         breathing
-                                        Disease          only)                           difficulty or
-                                        Specialist                                       collapse
+# Acute heart failure (fluid in lungs)
 
-  MED020     Typhoid      General       General          No symptoms    Persistent       Severe abdominal
-                          Medicine      Physician /      (risk-factor   fever, weakness, pain, intestinal
-                                        Infectious       screening      abdominal        bleeding,
-                                        Disease          only)          discomfort       confusion or
-                                        Specialist                                       shock
-  --------------------------------------------------------------------------------------------------------
+## Category
+Emergency Triage
 
-## Gastrointestinal and Abdominal Conditions
+## Relevant Condition ID
+MED003
 
-  ----------------------------------------------------------------------------------------------------------------
-  ID         Medical condition Department         Doctor               Green --       Yellow --    Red -- Critical
-                                                  specialization       Stable / no    Needs        warning signs
-                                                                       identified red assessment   
-                                                                       flags                       
-  ---------- ----------------- ------------------ -------------------- -------------- ------------ ---------------
-  MED021     Appendicitis      General Surgery    General Surgeon      Mild abdominal Increasing   Severe
-                                                                       discomfort     abdominal    abdominal pain,
-                                                                       without        pain,        rigid abdomen,
-                                                                       progression    especially   fever or
-                                                                                      lower right  collapse
-                                                                                      side         
+## Department
+Cardiology
 
-  MED022     Ruptured appendix General Surgery /  General Surgeon /    Not applicable Not          Severe
-             / Peritonitis     Emergency Medicine Emergency Physician  once suspected applicable   widespread
-                                                                                      once         abdominal pain,
-                                                                                      suspected    rigid abdomen,
-                                                                                                   fever or shock
+## Doctor Specialization
+Cardiologist
 
-  MED023     Kidney stones     Urology            Urologist            Mild           Severe flank Fever with
-                                                                       intermittent   pain, blood  flank pain,
-                                                                       side pain      in urine,    inability to
-                                                                                      nausea or    pass urine,
-                                                                                      vomiting     collapse or
-                                                                                                   signs of sepsis
+## Green -- Stable / No Identified Red Flags
+Stable, mild leg swelling
 
-  MED024     Gastroenteritis   General Medicine   General Physician    Loose stools,  Repeated     Fainting,
-             with dehydration                                          drinking       vomiting,    confusion,
-                                                                       fluids         dry mouth,   severe weakness
-                                                                       normally       reduced      or shock signs
-                                                                                      urination or 
-                                                                                      dizziness    
+## Yellow -- Needs Assessment
+Increasing breathlessness, swollen legs, difficulty lying flat
 
-  MED025     Mild diarrhoea    General Medicine   General Physician    Occasional     Frequent     Bloody stools,
-                                                                       loose stools,  stools or    severe
-                                                                       normal         mild cramps  dehydration or
-                                                                       hydration                   fainting
+## Red -- Critical Warning Signs
+Severe breathlessness at rest, pink frothy sputum, confusion
 
-  MED026     Acidity / Mild    General Medicine / General Physician /  Occasional     Persistent   Vomiting blood,
-             gastritis         Gastroenterology   Gastroenterologist   heartburn,     burning      black stools,
-                                                                       mild           pain, nausea severe chest or
-                                                                       discomfort     or recurrent abdominal pain
-                                                                                      vomiting     
+---
 
-  MED027     Vomiting blood    Gastroenterology / Gastroenterologist / Not applicable Not          Blood or
-             (GI bleeding)     Emergency Medicine Emergency Physician  once suspected applicable   coffee-ground
-                                                                                      once         material in
-                                                                                      suspected    vomit, fainting
-                                                                                                   or shock signs
+# Atrial fibrillation (irregular heartbeat)
 
-  MED028     Internal organ    Emergency Medicine Emergency Physician  Not applicable Not          Severe
-             bleeding          / General Surgery  / General Surgeon    once suspected applicable   abdominal pain,
-                                                                                      once         pale skin,
-                                                                                      suspected    rapid pulse,
-                                                                                                   dizziness or
-                                                                                                   collapse
+## Category
+Emergency Triage
 
-  MED029     Urinary infection General Medicine / General Physician /  Mild burning   Fever,       Fever with
-             with high fever   Urology            Urologist            urination      frequent     confusion, low
-                                                                       without fever  urination,   blood pressure,
-                                                                                      lower        severe flank
-                                                                                      abdominal    pain or shock
-                                                                                      discomfort   signs
+## Relevant Condition ID
+MED004
 
-  MED030     Severe food       General Medicine / General Physician /  Mild nausea or Repeated     Bloody vomit or
-             poisoning         Emergency Medicine Emergency Physician  stomach cramps vomiting or  stools, severe
-                                                                                      diarrhoea    dehydration,
-                                                                                                   confusion or
-                                                                                                   collapse
-  ----------------------------------------------------------------------------------------------------------------
+## Department
+Cardiology
 
-## Metabolic, Trauma and General Conditions
+## Doctor Specialization
+Cardiologist
 
-  -------------------------------------------------------------------------------------------------------------
-  ID         Medical          Department      Doctor            Green --      Yellow --      Red -- Critical
-             condition                        specialization    Stable / no   Needs          warning signs
-                                                                identified    assessment     
-                                                                red flags                    
-  ---------- ---------------- --------------- ----------------- ------------- -------------- ------------------
-  MED031     Diabetic         Endocrinology / Endocrinologist / Not           High blood     Deep rapid
-             ketoacidosis     Emergency       Emergency         applicable    sugar with     breathing,
-                              Medicine        Physician         once          nausea,        repeated vomiting,
-                                                                suspected     abdominal      confusion or
-                                                                              discomfort or  unconsciousness
-                                                                              ketones        
+## Green -- Stable / No Identified Red Flags
+Known irregular rhythm, no symptoms
 
-  MED032     Uncontrolled     Endocrinology / Endocrinologist / High blood    Excessive      Confusion, severe
-             diabetes         General         General Physician sugar without thirst,        dehydration,
-                              Medicine                          acute         frequent       vomiting or
-                                                                symptoms      urination,     abnormal breathing
-                                                                              fatigue or     
-                                                                              blurred vision 
+## Yellow -- Needs Assessment
+Palpitations, mild dizziness, breathlessness
 
-  MED033     Eclampsia        Obstetrics /    Obstetrician /    Pregnancy     High blood     Seizures during
-                              Emergency       Emergency         without       pressure,      pregnancy or
-                              Medicine        Physician         warning       severe         postpartum
-                                                                symptoms      headache or    
-                                                                              visual         
-                                                                              disturbances   
-                                                                              during         
-                                                                              pregnancy or   
-                                                                              postpartum     
+## Red -- Critical Warning Signs
+Chest pain, fainting, severe breathlessness, stroke symptoms
 
-  MED034     Anaphylaxis      Emergency       Emergency         Mild          Widespread     Throat or tongue
-                              Medicine        Physician /       localized     hives or       swelling,
-                                              Allergist         skin rash     swelling       breathing
-                                                                without other without        difficulty or
-                                                                symptoms      breathing or   collapse
-                                                                              circulation    
-                                                                              symptoms       
+---
 
-  MED035     Severe           General         General Physician Normal        Dry mouth,     Confusion,
-             dehydration      Medicine /      / Emergency       hydration, no thirst,        collapse, very low
-                              Emergency       Physician         symptoms      reduced        blood pressure or
-                              Medicine                                        urination or   shock signs
-                                                                              dizziness      
+# Hypertensive crisis
 
-  MED036     Bone fracture    Orthopaedics /  Orthopaedic       Minor pain    Localized      Open fracture,
-                              Emergency       Surgeon /         without       pain,          uncontrolled
-                              Medicine        Emergency         deformity or  swelling,      bleeding or absent
-                                              Physician         loss of       bruising or    circulation to
-                                                                function      difficulty     limb
-                                                                              moving         
+## Category
+Emergency Triage
 
-  MED037     Severe head      Emergency       Emergency         Minor bump,   Persistent     Unconsciousness,
-             injury           Medicine /      Physician /       fully alert,  headache,      seizure,
-                              Neurosurgery    Neurosurgeon      no warning    dizziness or   confusion, unequal
-                                                                signs         vomiting       pupils or
-                                                                                             deterioration
+## Relevant Condition ID
+MED005
 
-  MED038     Heat stroke      Emergency       Emergency         Mild heat     Heat exposure  High body
-                              Medicine        Physician         discomfort,   with weakness, temperature with
-                                                                normal mental dizziness or   confusion, seizure
-                                                                state         heavy sweating or collapse
+## Department
+Cardiology / Emergency Medicine
 
-  MED039     Seasonal allergy General         General Physician Mild sneezing Persistent     Breathing
-             / Skin allergy   Medicine /      / Dermatologist   or localized  rash,          difficulty, throat
-                              Dermatology                       itching       widespread     swelling or
-                                                                              itching or     collapse
-                                                                              swelling       
+## Doctor Specialization
+Cardiologist / Emergency Physician
 
-  MED040     Conjunctivitis   Ophthalmology   Ophthalmologist   Mild redness, Persistent     Severe eye pain,
-                                                                watery eyes   redness,       sudden vision
-                                                                              discharge or   loss, or chemical
-                                                                              discomfort     / penetrating eye
-                                                                                             injury
-  -------------------------------------------------------------------------------------------------------------
+## Green -- Stable / No Identified Red Flags
+Elevated blood pressure without symptoms or signs of acute organ injury
 
-------------------------------------------------------------------------
+## Yellow -- Needs Assessment
+Very high blood pressure requiring prompt reassessment
 
-## Department Reference
+## Red -- Critical Warning Signs
+Very high blood pressure with chest pain, neurological symptoms, confusion or breathlessness
 
-  -----------------------------------------------------------------------
+---
+
+# Stroke
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED006
+
+## Department
+Neurology
+
+## Doctor Specialization
+Neurologist / Emergency Physician
+
+## Green -- Stable / No Identified Red Flags
+No new neurological symptoms
+
+## Yellow -- Needs Assessment
+New transient weakness or speech disturbance
+
+## Red -- Critical Warning Signs
+Sudden facial droop, arm weakness, speech difficulty, vision loss or loss of balance
+
+---
+
+# Brain haemorrhage
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED007
+
+## Department
+Neurology / Emergency Medicine
+
+## Doctor Specialization
+Neurologist / Neurosurgeon
+
+## Green -- Stable / No Identified Red Flags
+Not applicable once suspected
+
+## Yellow -- Needs Assessment
+Not applicable once suspected
+
+## Red -- Critical Warning Signs
+Sudden severe headache, vomiting, confusion, seizure or collapse
+
+---
+
+# Pulmonary embolism (lung clot)
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED008
+
+## Department
+Pulmonology / Emergency Medicine
+
+## Doctor Specialization
+Pulmonologist / Emergency Physician
+
+## Green -- Stable / No Identified Red Flags
+No symptoms (risk-factor screening only)
+
+## Yellow -- Needs Assessment
+Mild unexplained breathlessness or chest discomfort
+
+## Red -- Critical Warning Signs
+Sudden severe breathlessness, chest pain, fainting or coughing blood
+
+---
+
+# Seizures / Status epilepticus
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED009
+
+## Department
+Neurology / Emergency Medicine
+
+## Doctor Specialization
+Neurologist / Emergency Physician
+
+## Green -- Stable / No Identified Red Flags
+Known epilepsy, fully recovered and stable
+
+## Yellow -- Needs Assessment
+Single seizure followed by full recovery
+
+## Red -- Critical Warning Signs
+Seizure lasting 5 minutes or longer, or repeated seizures without recovery
+
+---
+
+# Severe migraine
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED010
+
+## Department
+Neurology
+
+## Doctor Specialization
+Neurologist
+
+## Green -- Stable / No Identified Red Flags
+Mild familiar headache, no warning signs
+
+## Yellow -- Needs Assessment
+Severe familiar headache with nausea or light sensitivity
+
+## Red -- Critical Warning Signs
+Sudden thunderclap headache, new neurological deficit or confusion
+
+---
+
+# Severe asthma attack
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED011
+
+## Department
+Pulmonology / Emergency Medicine
+
+## Doctor Specialization
+Pulmonologist / Emergency Physician
+
+## Green -- Stable / No Identified Red Flags
+No current symptoms
+
+## Yellow -- Needs Assessment
+Wheezing or cough requiring assessment
+
+## Red -- Critical Warning Signs
+Severe breathlessness, inability to speak, exhaustion, blue lips or very poor air movement
+
+---
+
+# Moderate asthma attack
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED012
+
+## Department
+Pulmonology
+
+## Doctor Specialization
+Pulmonologist
+
+## Green -- Stable / No Identified Red Flags
+No current symptoms
+
+## Yellow -- Needs Assessment
+Wheezing, chest tightness, mild to moderate breathlessness
+
+## Red -- Critical Warning Signs
+Severe breathlessness, inability to speak or poor response to prescribed reliever
+
+---
+
+# Pneumonia
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED013
+
+## Department
+Pulmonology / General Medicine
+
+## Doctor Specialization
+Pulmonologist / Physician
+
+## Green -- Stable / No Identified Red Flags
+Mild cough, normal breathing
+
+## Yellow -- Needs Assessment
+Fever, productive cough, chest discomfort
+
+## Red -- Critical Warning Signs
+Severe breathing difficulty, blue lips, confusion or low oxygen
+
+---
+
+# Common cold / flu
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED014
+
+## Department
+General Medicine
+
+## Doctor Specialization
+General Physician
+
+## Green -- Stable / No Identified Red Flags
+Runny nose, sneezing, mild cough
+
+## Yellow -- Needs Assessment
+Fever, body aches, worsening cough
+
+## Red -- Critical Warning Signs
+Severe breathlessness, confusion or chest pain
+
+---
+
+# Sepsis / Septic shock
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED015
+
+## Department
+Emergency Medicine / General Medicine
+
+## Doctor Specialization
+Emergency Physician / Intensivist
+
+## Green -- Stable / No Identified Red Flags
+No symptoms (risk-factor screening only)
+
+## Yellow -- Needs Assessment
+Suspected infection with fever and worsening condition
+
+## Red -- Critical Warning Signs
+Confusion, very low blood pressure, cold clammy skin, rapid breathing or collapse
+
+---
+
+# Meningitis
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED016
+
+## Department
+General Medicine / Neurology
+
+## Doctor Specialization
+Physician / Neurologist
+
+## Green -- Stable / No Identified Red Flags
+Not applicable once suspected
+
+## Yellow -- Needs Assessment
+Fever with headache or neck discomfort
+
+## Red -- Critical Warning Signs
+Fever, stiff neck, severe headache, confusion, seizure or reduced consciousness
+
+---
+
+# Dengue fever
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED017
+
+## Department
+General Medicine
+
+## Doctor Specialization
+General Physician
+
+## Green -- Stable / No Identified Red Flags
+Mild fever, body aches, normal fluid intake
+
+## Yellow -- Needs Assessment
+High fever, headache, rash, body pain
+
+## Red -- Critical Warning Signs
+Severe abdominal pain, persistent vomiting, bleeding, cold clammy skin or shock signs
+
+---
+
+# Severe dengue
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED018
+
+## Department
+Emergency Medicine / General Medicine
+
+## Doctor Specialization
+Emergency Physician / Physician
+
+## Green -- Stable / No Identified Red Flags
+Not applicable once severe dengue is suspected
+
+## Yellow -- Needs Assessment
+Warning signs requiring hospital assessment
+
+## Red -- Critical Warning Signs
+Shock, significant bleeding or severe organ dysfunction
+
+---
+
+# Malaria
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED019
+
+## Department
+General Medicine
+
+## Doctor Specialization
+General Physician / Infectious Disease Specialist
+
+## Green -- Stable / No Identified Red Flags
+No symptoms (risk-factor screening only)
+
+## Yellow -- Needs Assessment
+Fever, chills, sweating, headache
+
+## Red -- Critical Warning Signs
+Confusion, seizures, breathing difficulty or collapse
+
+---
+
+# Typhoid
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED020
+
+## Department
+General Medicine
+
+## Doctor Specialization
+General Physician / Infectious Disease Specialist
+
+## Green -- Stable / No Identified Red Flags
+No symptoms (risk-factor screening only)
+
+## Yellow -- Needs Assessment
+Persistent fever, weakness, abdominal discomfort
+
+## Red -- Critical Warning Signs
+Severe abdominal pain, intestinal bleeding, confusion or shock
+
+---
+
+# Appendicitis
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED021
+
+## Department
+General Surgery
+
+## Doctor Specialization
+General Surgeon
+
+## Green -- Stable / No Identified Red Flags
+Mild abdominal discomfort without progression
+
+## Yellow -- Needs Assessment
+Increasing abdominal pain, especially lower right side
+
+## Red -- Critical Warning Signs
+Severe abdominal pain, rigid abdomen, fever or collapse
+
+---
+
+# Ruptured appendix / Peritonitis
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED022
+
+## Department
+General Surgery / Emergency Medicine
+
+## Doctor Specialization
+General Surgeon / Emergency Physician
+
+## Green -- Stable / No Identified Red Flags
+Not applicable once suspected
+
+## Yellow -- Needs Assessment
+Not applicable once suspected
+
+## Red -- Critical Warning Signs
+Severe widespread abdominal pain, rigid abdomen, fever or shock
+
+---
+
+# Kidney stones
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED023
+
+## Department
+Urology
+
+## Doctor Specialization
+Urologist
+
+## Green -- Stable / No Identified Red Flags
+Mild intermittent side pain
+
+## Yellow -- Needs Assessment
+Severe flank pain, blood in urine, nausea or vomiting
+
+## Red -- Critical Warning Signs
+Fever with flank pain, inability to pass urine, collapse or signs of sepsis
+
+---
+
+# Gastroenteritis with dehydration
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED024
+
+## Department
+General Medicine
+
+## Doctor Specialization
+General Physician
+
+## Green -- Stable / No Identified Red Flags
+Loose stools, drinking fluids normally
+
+## Yellow -- Needs Assessment
+Repeated vomiting, dry mouth, reduced urination or dizziness
+
+## Red -- Critical Warning Signs
+Fainting, confusion, severe weakness or shock signs
+
+---
+
+# Mild diarrhoea
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED025
+
+## Department
+General Medicine
+
+## Doctor Specialization
+General Physician
+
+## Green -- Stable / No Identified Red Flags
+Occasional loose stools, normal hydration
+
+## Yellow -- Needs Assessment
+Frequent stools or mild cramps
+
+## Red -- Critical Warning Signs
+Bloody stools, severe dehydration or fainting
+
+---
+
+# Acidity / Mild gastritis
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED026
+
+## Department
+General Medicine / Gastroenterology
+
+## Doctor Specialization
+General Physician / Gastroenterologist
+
+## Green -- Stable / No Identified Red Flags
+Occasional heartburn, mild discomfort
+
+## Yellow -- Needs Assessment
+Persistent burning pain, nausea or recurrent vomiting
+
+## Red -- Critical Warning Signs
+Vomiting blood, black stools, severe chest or abdominal pain
+
+---
+
+# Vomiting blood (GI bleeding)
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED027
+
+## Department
+Gastroenterology / Emergency Medicine
+
+## Doctor Specialization
+Gastroenterologist / Emergency Physician
+
+## Green -- Stable / No Identified Red Flags
+Not applicable once suspected
+
+## Yellow -- Needs Assessment
+Not applicable once suspected
+
+## Red -- Critical Warning Signs
+Blood or coffee-ground material in vomit, fainting or shock signs
+
+---
+
+# Internal organ bleeding
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED028
+
+## Department
+Emergency Medicine / General Surgery
+
+## Doctor Specialization
+Emergency Physician / General Surgeon
+
+## Green -- Stable / No Identified Red Flags
+Not applicable once suspected
+
+## Yellow -- Needs Assessment
+Not applicable once suspected
+
+## Red -- Critical Warning Signs
+Severe abdominal pain, pale skin, rapid pulse, dizziness or collapse
+
+---
+
+# Urinary infection with high fever
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED029
+
+## Department
+General Medicine / Urology
+
+## Doctor Specialization
+General Physician / Urologist
+
+## Green -- Stable / No Identified Red Flags
+Mild burning urination without fever
+
+## Yellow -- Needs Assessment
+Fever, frequent urination, lower abdominal discomfort
+
+## Red -- Critical Warning Signs
+Fever with confusion, low blood pressure, severe flank pain or shock signs
+
+---
+
+# Severe food poisoning
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED030
+
+## Department
+General Medicine / Emergency Medicine
+
+## Doctor Specialization
+General Physician / Emergency Physician
+
+## Green -- Stable / No Identified Red Flags
+Mild nausea or stomach cramps
+
+## Yellow -- Needs Assessment
+Repeated vomiting or diarrhoea
+
+## Red -- Critical Warning Signs
+Bloody vomit or stools, severe dehydration, confusion or collapse
+
+---
+
+# Diabetic ketoacidosis
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED031
+
+## Department
+Endocrinology / Emergency Medicine
+
+## Doctor Specialization
+Endocrinologist / Emergency Physician
+
+## Green -- Stable / No Identified Red Flags
+Not applicable once suspected
+
+## Yellow -- Needs Assessment
+High blood sugar with nausea, abdominal discomfort or ketones
+
+## Red -- Critical Warning Signs
+Deep rapid breathing, repeated vomiting, confusion or unconsciousness
+
+---
+
+# Uncontrolled diabetes
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED032
+
+## Department
+Endocrinology / General Medicine
+
+## Doctor Specialization
+Endocrinologist / General Physician
+
+## Green -- Stable / No Identified Red Flags
+High blood sugar without acute symptoms
+
+## Yellow -- Needs Assessment
+Excessive thirst, frequent urination, fatigue or blurred vision
+
+## Red -- Critical Warning Signs
+Confusion, severe dehydration, vomiting or abnormal breathing
+
+---
+
+# Eclampsia
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED033
+
+## Department
+Obstetrics / Emergency Medicine
+
+## Doctor Specialization
+Obstetrician / Emergency Physician
+
+## Green -- Stable / No Identified Red Flags
+Pregnancy without warning symptoms
+
+## Yellow -- Needs Assessment
+High blood pressure, severe headache or visual disturbances during pregnancy or postpartum
+
+## Red -- Critical Warning Signs
+Seizures during pregnancy or postpartum
+
+---
+
+# Anaphylaxis
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED034
+
+## Department
+Emergency Medicine
+
+## Doctor Specialization
+Emergency Physician / Allergist
+
+## Green -- Stable / No Identified Red Flags
+Mild localized skin rash without other symptoms
+
+## Yellow -- Needs Assessment
+Widespread hives or swelling without breathing or circulation symptoms
+
+## Red -- Critical Warning Signs
+Throat or tongue swelling, breathing difficulty or collapse
+
+---
+
+# Severe dehydration
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED035
+
+## Department
+General Medicine / Emergency Medicine
+
+## Doctor Specialization
+General Physician / Emergency Physician
+
+## Green -- Stable / No Identified Red Flags
+Normal hydration, no symptoms
+
+## Yellow -- Needs Assessment
+Dry mouth, thirst, reduced urination or dizziness
+
+## Red -- Critical Warning Signs
+Confusion, collapse, very low blood pressure or shock signs
+
+---
+
+# Bone fracture
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED036
+
+## Department
+Orthopaedics / Emergency Medicine
+
+## Doctor Specialization
+Orthopaedic Surgeon / Emergency Physician
+
+## Green -- Stable / No Identified Red Flags
+Minor pain without deformity or loss of function
+
+## Yellow -- Needs Assessment
+Localized pain, swelling, bruising or difficulty moving
+
+## Red -- Critical Warning Signs
+Open fracture, uncontrolled bleeding or absent circulation to limb
+
+---
+
+# Severe head injury
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED037
+
+## Department
+Emergency Medicine / Neurosurgery
+
+## Doctor Specialization
+Emergency Physician / Neurosurgeon
+
+## Green -- Stable / No Identified Red Flags
+Minor bump, fully alert, no warning signs
+
+## Yellow -- Needs Assessment
+Persistent headache, dizziness or vomiting
+
+## Red -- Critical Warning Signs
+Unconsciousness, seizure, confusion, unequal pupils or deterioration
+
+---
+
+# Heat stroke
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED038
+
+## Department
+Emergency Medicine
+
+## Doctor Specialization
+Emergency Physician
+
+## Green -- Stable / No Identified Red Flags
+Mild heat discomfort, normal mental state
+
+## Yellow -- Needs Assessment
+Heat exposure with weakness, dizziness or heavy sweating
+
+## Red -- Critical Warning Signs
+High body temperature with confusion, seizure or collapse
+
+---
+
+# Seasonal allergy / Skin allergy
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED039
+
+## Department
+General Medicine / Dermatology
+
+## Doctor Specialization
+General Physician / Dermatologist
+
+## Green -- Stable / No Identified Red Flags
+Mild sneezing or localized itching
+
+## Yellow -- Needs Assessment
+Persistent rash, widespread itching or swelling
+
+## Red -- Critical Warning Signs
+Breathing difficulty, throat swelling or collapse
+
+---
+
+# Conjunctivitis
+
+## Category
+Emergency Triage
+
+## Relevant Condition ID
+MED040
+
+## Department
+Ophthalmology
+
+## Doctor Specialization
+Ophthalmologist
+
+## Green -- Stable / No Identified Red Flags
+Mild redness, watery eyes
+
+## Yellow -- Needs Assessment
+Persistent redness, discharge or discomfort
+
+## Red -- Critical Warning Signs
+Severe eye pain, sudden vision loss, or chemical / penetrating eye injury
+
+---
+
+# Department Reference
+
+## Category
+Department Reference
+
+## Details
+
+-----------------------------------------------------------------------
   Medical department                  Conditions covered
   ----------------------------------- -----------------------------------
   Cardiology                          Heart attack, angina, acute heart
@@ -351,7 +1060,14 @@
 
 ------------------------------------------------------------------------
 
-## Notes on Classification
+---
+
+# Notes on Classification
+
+## Category
+Triage Classification
+
+## Details
 
 -   Green means no listed warning signs have been identified from the
     information entered; it does not rule out serious illness.
